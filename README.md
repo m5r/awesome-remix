@@ -69,6 +69,7 @@ A curated list of awesome [Remix 💿](https://remix.run) packages and resources
 
 ## Example Apps
 
+- [Auth.js + Remix OAuth example](https://github.com/mockatoo/examples/tree/main/authjs-remix) - Sign-in with Google, GitHub, Apple and five other providers through an Auth.js resource route, with Playwright sign-in tests that run in CI against a hosted mock OAuth provider.
 - [kentcdodds.com](https://github.com/kentcdodds/kentcdodds.com)
 - [hova-labs-remix](https://github.com/HovaLabs/hova-labs-remix)
 - [snkrs](https://github.com/mcansh/snkrs)
